@@ -1,0 +1,1 @@
+[游戏规则](https://github.com/CandyRGB/SDLShooter/blob/main/GAME_RULES.md)
